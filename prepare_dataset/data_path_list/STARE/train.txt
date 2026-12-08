@@ -1,0 +1,10 @@
+/media/yy/新加卷1/retina-dataset/STARE/stare-images/im0001.ppm /media/yy/新加卷1/retina-dataset/STARE/labels-ah/im0001.ah.ppm /media/yy/新加卷1/retina-dataset/STARE/stare-masks/im0001.bmp
+/media/yy/新加卷1/retina-dataset/STARE/stare-images/im0002.ppm /media/yy/新加卷1/retina-dataset/STARE/labels-ah/im0002.ah.ppm /media/yy/新加卷1/retina-dataset/STARE/stare-masks/im0002.bmp
+/media/yy/新加卷1/retina-dataset/STARE/stare-images/im0003.ppm /media/yy/新加卷1/retina-dataset/STARE/labels-ah/im0003.ah.ppm /media/yy/新加卷1/retina-dataset/STARE/stare-masks/im0003.bmp
+/media/yy/新加卷1/retina-dataset/STARE/stare-images/im0004.ppm /media/yy/新加卷1/retina-dataset/STARE/labels-ah/im0004.ah.ppm /media/yy/新加卷1/retina-dataset/STARE/stare-masks/im0004.bmp
+/media/yy/新加卷1/retina-dataset/STARE/stare-images/im0005.ppm /media/yy/新加卷1/retina-dataset/STARE/labels-ah/im0005.ah.ppm /media/yy/新加卷1/retina-dataset/STARE/stare-masks/im0005.bmp
+/media/yy/新加卷1/retina-dataset/STARE/stare-images/im0044.ppm /media/yy/新加卷1/retina-dataset/STARE/labels-ah/im0044.ah.ppm /media/yy/新加卷1/retina-dataset/STARE/stare-masks/im0044.bmp
+/media/yy/新加卷1/retina-dataset/STARE/stare-images/im0077.ppm /media/yy/新加卷1/retina-dataset/STARE/labels-ah/im0077.ah.ppm /media/yy/新加卷1/retina-dataset/STARE/stare-masks/im0077.bmp
+/media/yy/新加卷1/retina-dataset/STARE/stare-images/im0081.ppm /media/yy/新加卷1/retina-dataset/STARE/labels-ah/im0081.ah.ppm /media/yy/新加卷1/retina-dataset/STARE/stare-masks/im0081.bmp
+/media/yy/新加卷1/retina-dataset/STARE/stare-images/im0082.ppm /media/yy/新加卷1/retina-dataset/STARE/labels-ah/im0082.ah.ppm /media/yy/新加卷1/retina-dataset/STARE/stare-masks/im0082.bmp
+/media/yy/新加卷1/retina-dataset/STARE/stare-images/im0139.ppm /media/yy/新加卷1/retina-dataset/STARE/labels-ah/im0139.ah.ppm /media/yy/新加卷1/retina-dataset/STARE/stare-masks/im0139.bmp

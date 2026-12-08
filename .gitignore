@@ -1,0 +1,6 @@
+# Pretrained model checkpoints (too large for GitHub)
+*.pth
+
+# Python cache
+__pycache__/
+*.py[cod]
