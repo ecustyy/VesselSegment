@@ -49,6 +49,7 @@ from networks.direction_aware_attention import (
     create_direction_attention
 )
 from networks.direction_aware_hybrid import DirectionAwareHybridBottleneck
+from networks.cross_scan_mamba import DirectionMambaEncoder, CrossScanBottleneckWrapper
 
 
 def create_model(args, device):
@@ -109,24 +110,16 @@ def create_model(args, device):
     
     # Add Hybrid Mamba-Transformer bottleneck if enabled
     if args.use_hybrid:
-        print(f"Adding Hybrid Mamba-Transformer Bottleneck ({args.hybrid_fusion_type})...")
+        print(f"Adding Cross-Scan Mamba Bottleneck (d_state={args.hybrid_d_state})...")
         
-        hybrid_bottleneck = DirectionAwareHybridBottleneck(
-            in_channels=512,  # From CNN encoder
-            out_channels=512,  # To CNN decoder
-            d_model=args.hybrid_d_model,
-            num_heads=args.hybrid_num_heads,
+        cross_scan_mamba = DirectionMambaEncoder(
+            dim=args.hybrid_d_model,
             num_layers=args.hybrid_num_layers,
             d_state=args.hybrid_d_state,
-            num_directions=args.num_directions,
-            fusion_type=args.hybrid_fusion_type,
         )
         
-        # Replace or add to network
-        net.hybrid_bottleneck = hybrid_bottleneck.to(device)
-        net.use_hybrid = True
-    else:
-        net.use_hybrid = False
+        net = CrossScanBottleneckWrapper(net, cross_scan_mamba).to(device)
+        print("Wrapped ViT model with Cross-Scan Mamba bottleneck")
     
     print(f"Model created with direction-aware innovations")
     print(f"Total number of parameters: {count_parameters(net):,}")

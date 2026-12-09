@@ -5,7 +5,7 @@ Official code for the paper
 
 ## Directory structure
 
-- `train_updated.py` — main training script (final model)
+- `train_cross_scan.py` — main training script (final model, with Cross-Scan Mamba bottleneck)
 - `test.py` / `test_model.py` — evaluation scripts
 - `eval_per_image.py` — per-image evaluation
 - `config.py` / `config_updated.py` — configuration
@@ -33,13 +33,12 @@ Official code for the paper
 Train the final model (Ours Full + dynamic direction consistency loss) on DRIVE:
 
 ```bash
-python train_updated.py \
-    --save ablation_Phase1/ours_full_dir_loss \
+python train_cross_scan.py \
+    --save ablation_Phase1/ours_full_crossscan_dir_loss \
     --train_data_path_list ./prepare_dataset/data_path_list/DRIVE/train.txt \
     --test_data_path_list ./prepare_dataset/data_path_list/DRIVE/test.txt \
-    --N_epochs 50 --batch_size 16 \
+    --N_epochs 50 --batch_size 8 \
     --use_hybrid --use_direction_attention --use_direction_loss \
-    --hybrid_fusion_type gated \
     --direction_loss_weight 0.1
 ```
 
@@ -50,7 +49,7 @@ before training.
 ## Evaluation
 
 ```bash
-python test_model.py ours_full_dir_loss dir_loss
+python test_model.py ours_full_crossscan_dir_loss dir_loss
 ```
 
 ## Pretrained models
